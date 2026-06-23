@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class RepoTest : MonoBehaviour
 {
-    public int num = 1;
+    public int num = 12;
     void Start()
     {
         print($"这是第{num}次");
